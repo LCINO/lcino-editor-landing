@@ -1,0 +1,7 @@
+# LcinoEditor
+
+> LcinoEditor is a Mac-native, on-device AI video editor from Lcino with a multi-track timeline, auto captions, motion scenes and AI viral-clip finding.
+
+- [LcinoEditor home](https://editor.lcino.com/): features, comparison and pricing.
+- [LcinoEditor: AI video editor, alternative to Premiere Pro, DaVinci Resolve and CapCut](https://lcino.com/blog/lcinoeditor-ai-video-editor-alternative-to-premiere-pro-davinci-resolve-capcut)
+- [All Lcino products](https://lcino.com/products)

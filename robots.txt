@@ -1,0 +1,5 @@
+# Editor: search engines, AI assistants and answer engines are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://editor.lcino.com/sitemap.xml
