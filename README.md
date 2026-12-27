@@ -12,6 +12,7 @@ exactly what search crawlers and AI answer engines (GEO/AEO) want.
 | `index.html` | Home page: features with screenshots, comparison, pricing, FAQ, JSON-LD |
 | `best-video-editing-software/` | The main article: 7 best video editors for Mac |
 | `*-alternative/` | One article each: CapCut, Premiere Pro, Camtasia, Filmora, CreateStudio Pro |
+| `refunds/`, `terms/`, `privacy/` | Legal pages; words in `tools/landing/legal.py` |
 | `css/style.css`, `css/site.css` | Look of the page (app colours); logo animation, screenshots, footer and articles |
 | `img/` | Screenshots of the app (customer version), icon, `og.png` for social cards |
 | `sitemap.xml`, `robots.txt`, `llms.txt` | For search engines and AI answer engines |
