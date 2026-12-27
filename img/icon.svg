@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="LcinoEditor">
+  <title>LcinoEditor</title>
+  <!-- Lcino family: dark tile, one glyph in the app's colour, the shared coral accent.
+       The master brand's three rising bars lie down as timeline clips (an "E");
+       the coral playhead runs across them. -->
+  <defs><linearGradient id="lce" x1="30" y1="30" x2="100" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7C8CFF"/><stop offset="1" stop-color="#C9BEFF"/></linearGradient></defs>
+  <rect width="128" height="128" rx="28" fill="#0B0F1A"/>
+  <path d="M30 40H48M30 65H78M30 90H98" fill="none" stroke="url(#lce)" stroke-width="12" stroke-linecap="round"/>
+  <rect x="64" y="26" width="7" height="78" rx="3.5" fill="#FF6A3D" stroke="#0B0F1A" stroke-width="3" paint-order="stroke"/>
+  <circle cx="67.5" cy="23" r="11" fill="#FF6A3D" stroke="#0B0F1A" stroke-width="3" paint-order="stroke"/>
+</svg>

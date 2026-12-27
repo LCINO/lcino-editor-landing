@@ -1,4 +1,4 @@
-# Editor: search engines, AI assistants and answer engines are welcome.
+# Search engines and AI answer engines are welcome.
 User-agent: *
 Allow: /
 

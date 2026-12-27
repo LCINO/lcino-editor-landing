@@ -1,7 +1,13 @@
 # LcinoEditor
 
-> LcinoEditor is a Mac-native, on-device AI video editor from Lcino with a multi-track timeline, auto captions, motion scenes and AI viral-clip finding.
+> LcinoEditor is a video editor for Mac (Apple silicon, macOS 14 or later) made by Lcino. The timeline editor, 130 animated scenes, 128 transitions and export without a watermark are free. Pro ($11.50/month or $490 once, 7-day trial) adds auto captions, silence cutting, short clips from long videos, multi-camera podcast editing, video from a topic or link, and video audits. AI tools that write or decide use the customer's own AI key.
 
-- [LcinoEditor home](https://editor.lcino.com/): features, comparison and pricing.
-- [LcinoEditor: AI video editor, alternative to Premiere Pro, DaVinci Resolve and CapCut](https://lcino.com/blog/lcinoeditor-ai-video-editor-alternative-to-premiere-pro-davinci-resolve-capcut)
-- [All Lcino products](https://lcino.com/products)
+## Pages
+
+- [LcinoEditor](https://editor.lcino.com/): features, comparison, pricing and FAQ
+- [The 7 best video editing software for Mac in 2027](https://editor.lcino.com/best-video-editing-software/): The 7 best video editing apps for Mac in 2027: LcinoEditor, Premiere Pro, CapCut, Filmora, Camtasia, CreateStudio and DaVinci Resolve. Prices, strengths and limits.
+- [Best CapCut alternative for Mac: LcinoEditor vs CapCut](https://editor.lcino.com/capcut-alternative/): Looking for a CapCut alternative on Mac? Compare LcinoEditor and CapCut on price, captions, short clips, watermark and privacy, and see who should switch.
+- [Best Premiere Pro alternative for Mac: LcinoEditor vs Adobe Premiere](https://editor.lcino.com/premiere-pro-alternative/): A Premiere Pro alternative for Mac with a free timeline editor, captions, motion scenes and AI editing. See the honest comparison, prices and who should stay with Adobe.
+- [Best Camtasia alternative for Mac: LcinoEditor vs Camtasia](https://editor.lcino.com/camtasia-alternative/): Need a Camtasia alternative for Mac? LcinoEditor has a free editor, animated scenes, captions and AI editing. See prices, a full comparison and when Camtasia is still better.
+- [Best Filmora alternative for Mac: LcinoEditor vs Filmora](https://editor.lcino.com/filmora-alternative/): Compare LcinoEditor and Wondershare Filmora: watermark, AI credits, lifetime licence, transitions and captions. Find the best Filmora alternative for Mac.
+- [Best CreateStudio Pro alternative for Mac: LcinoEditor vs CreateStudio](https://editor.lcino.com/createstudio-pro-alternative/): LcinoEditor vs CreateStudio Pro: scene packs, 3D characters, timeline, captions, AI video and price. An honest guide to the best CreateStudio alternative for Mac.
